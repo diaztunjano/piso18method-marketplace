@@ -13,13 +13,10 @@
       "name": "piso18method",
       "description": "Structured development methodology: Discovery → Planning → Execution → Completion. Enforces TDD, two-stage code review, and systematic task execution.",
       "version": "1.0.0",
-      "author": {
-        "name": "David Diaz",
-        "email": "david@piso18.io"
-      },
-      "source": "https://github.com/diaztunjano/piso18method",
-      "category": "methodology",
-      "tags": ["methodology", "tdd", "code-review", "planning", "workflow", "dispatcher-pattern"]
+      "source": {
+        "source": "url",
+        "url": "https://github.com/diaztunjano/piso18method.git"
+      }
     }
   ]
 }
